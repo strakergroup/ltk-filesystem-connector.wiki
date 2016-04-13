@@ -13,5 +13,6 @@ python -m unittest test_file.TestClass
 
 Running the entire directory of tests:
 ```
-python -m unittest discover`
+python -m unittest discover
 ```
+*Note: The discover functionality is only available in Python2.7+*
