@@ -10,6 +10,7 @@
   * `[Environment]::SetEnvironmentVariable("Path", "$env:Path;C:\Python27\Scripts", "User")`
   * Restart Powershell
 3. Download the Lingotek Translation Utility by running `pip install ltk`. 
+4. Run the Lingotek Translation Utility by using `ltk`.
 
 * Optional: in order execute Python scripts, run C:\Python27\python.exe
   * Add Python to your PATH variable so python.exe can be executed easily in the future
