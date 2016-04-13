@@ -1,5 +1,6 @@
 First, create a file that looks like `config.sample` and name it `config`.
-**Note**: The paths are currently not generalized so you must be in the `tests/test_actions` directory to be able to run these tests. 
+
+*Note: The paths are currently not generalized so you must be in the `tests/test_actions` directory to be able to run these tests. *
 
 Running a specific test case:
 ```
