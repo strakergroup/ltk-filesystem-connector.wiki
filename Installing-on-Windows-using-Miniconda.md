@@ -19,7 +19,7 @@
 
     ``` pip install ltk ```
 
-4. Run filesystem connector
+4. Run filesystem-connector
 
     ```
 ltk  
