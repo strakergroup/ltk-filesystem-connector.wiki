@@ -4,7 +4,7 @@
   
   Miniconda can be downloaded at http://conda.pydata.org/miniconda.html
 
-  (Python 2.7 is recommended with current code)
+  (Python 3.5 is recommended with current code)
 
 2. Check the system.
 
