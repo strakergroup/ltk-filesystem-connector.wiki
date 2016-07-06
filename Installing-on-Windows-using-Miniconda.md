@@ -4,8 +4,6 @@
   
   Miniconda can be downloaded at http://conda.pydata.org/miniconda.html
 
-  (Miniconda with Python 3.5 is supported with the current version)
-
 2. Check the system.
 
   After you install Miniconda, you can check the version of python and pip to make sure it is installed on your system.
