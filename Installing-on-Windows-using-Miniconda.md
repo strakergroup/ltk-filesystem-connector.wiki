@@ -1,6 +1,6 @@
 1. Install Miniconda
 
-  Miniconda is an open source package management system and environment management system. It helps you to install the environment for you including python and pip for setting up and using the filesystem connector.
+  Miniconda is an open source package management system and environment management system. It helps install the environment for you including python and pip for setting up and using the Filesystem Connector.
   
   Miniconda can be downloaded at http://conda.pydata.org/miniconda.html
 
@@ -12,12 +12,12 @@
 
     ``` pip -V ```
 
-3. Install filesystem connector
-  If everything is set up correctly, you can use pip to install Lingotek's filesystem connector.
+3. Install the Filesystem Connector
+  If everything is set up correctly, you can use pip to install Lingotek's Filesystem Connector.
 
     ``` pip install ltk ```
 
-4. Run filesystem-connector
+4. Run the Filesystem Connector
 
     ```
 ltk  
