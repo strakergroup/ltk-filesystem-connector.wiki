@@ -1,6 +1,6 @@
 **Note**: These instructions are for Windows Powershell, which should be included in Windows 8+. If using older versions of Windows, it can be installed [here](https://msdn.microsoft.com/en-us/powershell/scripting/topic/installing-windows-powershell).
 
-**Install on Windows using Miniconda** : Miniconda provides an easy way to set up the environment for filesystem-connector. This [page](https://github.com/Lingotek/filesystem-connector/wiki/Installing-on-Windows-using-Miniconda) explains about how to install using Miniconda
+**Install on Windows using Miniconda** : Miniconda provides an easy way to set up the environment for filesystem-connector. This [page](https://github.com/Lingotek/filesystem-connector/wiki/Installing-on-Windows-using-Miniconda) explains how to install using Miniconda.
 
 **Install on Windows manually**
 
@@ -21,3 +21,9 @@
   * `[Environment]::SetEnvironmentVariable("Path", "$env:Path;C:\Python34", "User")`
   * Note: `C:\Python34` should be replaced with the path to wherever Python is installed.
   * Restart Powershell for the changes to take effect
+
+**Debugging**  
+
+***Permission denied error with watch***  
+Example: PermissionError: [Errno 13] Permission denied: 'watch_dir/test.html'  
+If your system has antivirus auto protect activated, then you may encounter permission errors with specific file types. Make sure that your watch directory is excluded from auto protect.
