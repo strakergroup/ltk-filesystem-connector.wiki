@@ -26,4 +26,5 @@
 
 ***Permission denied error with watch***  
 Example: PermissionError: [Errno 13] Permission denied: 'watch_dir/test.html'  
+
 If your system has antivirus auto protect activated, then you may encounter permission errors with specific file types. Make sure that your watch directory is excluded from auto protect.
