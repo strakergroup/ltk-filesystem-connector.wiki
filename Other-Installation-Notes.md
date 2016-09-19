@@ -1,5 +1,5 @@
 ## Tips ##
-The Lingotek Translation Utility is written in Python, so it runs on most systems. Should you run into any issues, below are some suggestions and troubleshooting tips.
+The Lingotek Filesystem-Connector is written in Python, so it runs on most systems. Should you run into any issues, below are some suggestions and troubleshooting tips.
 
 ### virtualenv ###
 Like most Python development tools, you might consider installing inside a virtualenv (with a virtualenv wrapper), but it can be installed globally using sudo as well.
