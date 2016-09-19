@@ -5,7 +5,7 @@ The Lingotek Filesystem-Connector is written in Python, so it runs on most syste
 Like most Python development tools, you might consider installing inside a virtualenv [(with a virtualenv wrapper)] (https://virtualenvwrapper.readthedocs.io/en/latest/), but it can be installed globally using sudo as well.
 
 ```
-pip install virtualenvwrapper
+pip install virtualenv
 ```
 
 ```
