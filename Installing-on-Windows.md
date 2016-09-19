@@ -1,4 +1,4 @@
-**Note**: These instructions are for Windows Powershell, which should be included in Windows 8+. If using older versions of Windows, it can be installed [here](https://msdn.microsoft.com/en-us/powershell/scripting/topic/installing-windows-powershell). [Instructions are included](https://github.com/Lingotek/filesystem-connector/wiki/Installing-on-Windows-Manually) for those who would like to install on Windows manually.
+**Note**: These instructions are for Windows Powershell, which should be included in Windows 8+. If using older versions of Windows, it can be installed [here](https://msdn.microsoft.com/en-us/powershell/scripting/topic/installing-windows-powershell). For those who prefer, [instructions are included](https://github.com/Lingotek/filesystem-connector/wiki/Installing-on-Windows-Manually) for installing on Windows manually.
 
 **Install on Windows using Miniconda** : Miniconda provides an easy way to set up the environment for filesystem-connector. 
 
