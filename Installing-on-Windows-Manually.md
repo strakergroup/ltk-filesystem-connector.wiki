@@ -11,6 +11,7 @@
 3. Download the Lingotek Translation Utility by running `pip install ltk`. 
 4. Run the Lingotek Translation Utility by using `ltk`.
 
+
 * Optional: in order execute Python scripts, run C:\Python34\python.exe
   * Add Python to your PATH variable so python.exe can be executed easily in the future
   * `[Environment]::SetEnvironmentVariable("Path", "$env:Path;C:\Python34", "User")`
