@@ -12,6 +12,7 @@ pip install virtualenv
 virtualenv venv
 ```
 Where venv is the name of the virtual environment -- it can be anything you want. 
+
 Start the virtual environment:
 
 ```
