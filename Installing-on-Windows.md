@@ -53,7 +53,7 @@ Commands:
             remote copy
   status    Gets the status of a specific document or all documents
   watch     Watches local and remote files
-
+```
 
 * Optional: in order execute Python scripts, run C:\Python34\python.exe
   * Add Python to your PATH variable so python.exe can be executed easily in the future
