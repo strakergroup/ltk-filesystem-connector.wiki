@@ -22,9 +22,11 @@
     ``` pip install ltk ```
 
 4. Run the Filesystem Connector
+```#bash
+$ltk
+```
 
-    ```
-ltk  
+```  
 Usage: ltk [OPTIONS] COMMAND [ARGS]...
 
 Options:
