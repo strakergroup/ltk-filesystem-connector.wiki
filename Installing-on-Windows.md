@@ -54,16 +54,3 @@ Commands:
   status    Gets the status of a specific document or all documents
   watch     Watches local and remote files
 ```
-
-* Optional: in order execute Python scripts, run C:\Python34\python.exe
-  * Add Python to your PATH variable so python.exe can be executed easily in the future
-  * `[Environment]::SetEnvironmentVariable("Path", "$env:Path;C:\Python34", "User")`
-  * Note: `C:\Python34` should be replaced with the path to wherever Python is installed.
-  * Restart Powershell for the changes to take effect
-
-**Debugging**  
-
-***Permission denied error with watch***  
-Example: PermissionError: [Errno 13] Permission denied: 'watch_dir/test.html'  
-
-If your system has antivirus auto protect activated, then you may encounter permission errors with specific file types. Make sure that your watch directory is excluded from auto protect.
