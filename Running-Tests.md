@@ -1,4 +1,4 @@
-First, create a file that looks like `config.sample` and name it `config`. Then use one of the two methods.
+First, create a file that looks like `config.sample` and name it `config`. You may then begin running tests as described below.
 
 *Note: The paths are currently not generalized so you must be in the `tests/test_actions` directory to be able to run these tests.*
 
