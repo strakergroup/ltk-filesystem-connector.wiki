@@ -15,7 +15,7 @@ nosetests <test_name>
 ```
 For example,
 ```
-nosetests test_list
+nosetests test_init
 ```
 
 <!---
