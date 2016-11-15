@@ -11,9 +11,14 @@ nosetests
 ```
 To run a specific test, run:
 ```
-nose <test_name>
+nosetests <test_name>
+```
+For example,
+```
+nosetests test_list
 ```
 
+<!---
 ----
 
 Alternatively, tests can be run generically using python's unittest functionality, as follows...
@@ -33,3 +38,4 @@ Running the entire directory of tests:
 python -m unittest discover
 ```
 *Note: The discover functionality is only available in Python2.7+*
+ --->
