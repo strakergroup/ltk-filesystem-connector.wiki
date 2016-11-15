@@ -1,4 +1,4 @@
-There are two ways to run the tests. First, create a file that looks like `config.sample` and name it `config`. Then use one of the two methods.
+First, create a file that looks like `config.sample` and name it `config`. Then use one of the two methods.
 
 *Note: The paths are currently not generalized so you must be in the `tests/test_actions` directory to be able to run these tests.*
 
@@ -14,7 +14,9 @@ To run a specific test, run...
 nose <test_name>
 ```
 
-**OR**
+----
+
+Alternatively, tests can be run generically using python's unittest functionality, as follows...
 
 Running a specific test case:
 ```
