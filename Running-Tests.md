@@ -1,6 +1,15 @@
-First, create a file that looks like `config.sample` and name it `config`.
+There are two ways to run the tests. First, create a file that looks like `config.sample` and name it `config`. Then use one of the two methods.
 
 *Note: The paths are currently not generalized so you must be in the `tests/test_actions` directory to be able to run these tests.*
+
+```
+pip install nosetests
+```
+Run nosetests and it'll run every test file
+
+Run nose <test_name> to run a specific test
+
+**OR**
 
 Running a specific test case:
 ```
