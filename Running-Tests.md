@@ -5,9 +5,14 @@ There are two ways to run the tests. First, create a file that looks like `confi
 ```
 pip install nose
 ```
-Run nosetests and it'll run every test file
-
-Run nose <test_name> to run a specific test
+Next, you may run all tests using the following command:
+```
+nosetests
+```
+To run a specific test, run...
+```
+nose <test_name>
+```
 
 **OR**
 
