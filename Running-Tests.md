@@ -3,7 +3,7 @@ There are two ways to run the tests. First, create a file that looks like `confi
 *Note: The paths are currently not generalized so you must be in the `tests/test_actions` directory to be able to run these tests.*
 
 ```
-pip install nosetests
+pip install nose
 ```
 Run nosetests and it'll run every test file
 
