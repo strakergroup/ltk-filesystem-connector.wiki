@@ -9,7 +9,7 @@ Next, you may run all tests using the following command:
 ```
 nosetests
 ```
-To run a specific test, run...
+To run a specific test, run:
 ```
 nose <test_name>
 ```
