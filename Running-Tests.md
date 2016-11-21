@@ -3,19 +3,27 @@ First, create a file that looks like `config.sample` (found in the `test_actions
 *Note: The paths are currently not generalized so you must be in the `tests/test_actions` directory to be able to run these tests.*
 
 ```
-pip install nose
+pip install -U pytest
 ```
 Next, you may run all tests using the following command:
 ```
-nosetests
+pytest
 ```
-To run a specific test, run:
+To test a specific class, run:
 ```
-nosetests <test_name>
+pytest <test_class_file>
 ```
 For example,
 ```
-nosetests test_init
+pytest test_add.py
+```
+To run a specific test, run:
+```
+pytest <test_class_file>::<TestClass>::<test_name>
+```
+For example,
+```
+pytest test_add.py::TestAdd::test_add_db
 ```
 
 <!---
