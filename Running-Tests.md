@@ -25,6 +25,12 @@ For example,
 ```
 pytest test_add.py::TestAdd::test_add_db
 ```
+For help on specifying and selecting tests, visit: [http://doc.pytest.org/en/latest/usage.html#specifying-tests-selecting-tests](http://doc.pytest.org/en/latest/usage.html#specifying-tests-selecting-tests)
+
+For command line options and configuration, run:
+```
+pytest -h
+```
 
 <!---
 ----
